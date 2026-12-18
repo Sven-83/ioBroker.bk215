@@ -75,14 +75,14 @@
         "supportedMessages": {
             "custom": false,
             "deviceManager": false
-        },
-        "encryptedNative": [
-            "cloudPassword"
-        ],
-        "protectedNative": [
-            "cloudPassword"
-        ]
+        }
     },
+    "encryptedNative": [
+        "cloudPassword"
+    ],
+    "protectedNative": [
+        "cloudPassword"
+    ],
     "native": {
         "cloudEmail": "",
         "cloudPassword": "",
